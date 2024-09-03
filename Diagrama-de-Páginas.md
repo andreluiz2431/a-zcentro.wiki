@@ -2,50 +2,42 @@
 
 ## Estrutura do Diagrama de Páginas
 
-Home
-│
-├── Produtos
-│   ├── Lista de Produtos
-│   ├── Detalhes do Produto
-│   │   ├── Comentários
-│   │   ├── Avaliações
-│   │   └── Recomendações
-│   └── Pesquisa/Filtragem
-│
-├── Promoções
-│   ├── Lista de Promoções
-│   └── Detalhes da Promoção
-│
-├── Notícias
-│   ├── Lista de Notícias
-│   └── Detalhes da Notícia
-│
-├── Carrinho de Compras
-│   ├── Visualizar Carrinho
-│   ├── Alterar Quantidades
-│   └── Finalizar Compra
-│
-├── Pedidos
-│   ├── Lista de Pedidos
-│   └── Detalhes do Pedido
-│
-├── Conta do Usuário
-│   ├── Perfil
-│   ├── Histórico de Compras
-│   ├── Configurações
-│   └── Chat de Suporte
-│
-├── Admin
-│   ├── Gerenciar Produtos
-│   ├── Gerenciar Promoções
-│   ├── Gerenciar Notícias
-│   ├── Gerenciar Usuários
-│   └── Relatórios
-│
-└── Autenticação
-    ├── Login
-    ├── Registro
-    └── Recuperação de Senha
+- **Home**
+- **Produtos**
+  - Lista de Produtos
+  - Detalhes do Produto
+    - Comentários
+    - Avaliações
+    - Recomendações
+  - Pesquisa/Filtragem
+- **Promoções**
+  - Lista de Promoções
+  - Detalhes da Promoção
+- **Notícias**
+  - Lista de Notícias
+  - Detalhes da Notícia
+- **Carrinho de Compras**
+  - Visualizar Carrinho
+  - Alterar Quantidades
+  - Finalizar Compra
+- **Pedidos**
+  - Lista de Pedidos
+  - Detalhes do Pedido
+- **Conta do Usuário**
+  - Perfil
+  - Histórico de Compras
+  - Configurações
+  - Chat de Suporte
+- **Admin**
+  - Gerenciar Produtos
+  - Gerenciar Promoções
+  - Gerenciar Notícias
+  - Gerenciar Usuários
+  - Relatórios
+- **Autenticação**
+  - Login
+  - Registro
+  - Recuperação de Senha
 
 
 ## Descrição das Páginas
